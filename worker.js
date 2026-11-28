@@ -619,7 +619,7 @@ function stopSpeech() {
 }
 function cleanForSpeech(s) {
   return s.replace(/\x60\x60\x60[\s\S]*?\x60\x60\x60/g, ' Bloco de código. ')
-    .replace(/[*_#`>]/g, '')
+    .replace(/[*_#\x60>]/g, '')
     .replace(/\[\d{1,2}\]/g, '')
     .trim();
 }
