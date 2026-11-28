@@ -129,14 +129,4 @@ export default {
 
     return new Response(readable, { headers: SSE });
   }
-};.text });
-          }
-        }
-        for (const x of results) await send({ s: { url: x.url, title: x.title || x.url } });
-      } catch { try { await send({ e: 'Falha de conexão' }); } catch {} }
-      finally { try { await w.close(); } catch {} }
-    })());
-
-    return new Response(readable, { headers: SSE });
-  }
 };
