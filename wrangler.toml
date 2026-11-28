@@ -3,5 +3,4 @@ main = "worker.js"
 compatibility_date = "2025-06-01"
 
 [vars]
-# Modelo gratuito do Google. Se der erro 404 no futuro, troque por um modelo atual em aistudio.google.com
-GEMINI_MODEL_NAME = "gemini-3.8-flash"
+GEMINI_MODEL_NAME = "gemini-3.5-flash-lite"
