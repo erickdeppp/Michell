@@ -1,0 +1,7 @@
+name = "chat-ia"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+# Modelo do Google usado (veja os limites gratuitos em aistudio.google.com)
+GEMINI_MODEL = "gemini-2.5-flash"
