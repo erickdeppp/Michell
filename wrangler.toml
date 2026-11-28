@@ -4,3 +4,9 @@ compatibility_date = "2025-06-01"
 
 [vars]
 GEMINI_MODEL_NAME = "gemini-3.5-flash-lite"
+PRO_PRICE_BRL = "9.90"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "assistente-michell-db"
+database_id = "705bc4c5-4736-4775-9c3b-4bedf742fdc3"
